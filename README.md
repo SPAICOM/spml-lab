@@ -48,6 +48,29 @@ Contents:
 - **`home_ex2.py`** — Home Exercise 2 (solution)  
   *Implementation of a Graph Attention Network (GAT) for node classification.*
 
+### `fed_lab/`
+This directory contains the code presented for the **third laboratory session** dedicated to **Federated Learning (FL)**, and solutions to the exercises.
+You can enjoy the notebook in colab clicking over the badge:
+
+<a target="_blank" href="https://colab.research.google.com/github/SPAICOM/spml-lab/blob/main/fed_lab/Fed_Lab.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
+</a>
+
+
+Contents:
+
+- **`exercise_1.py`** — Exercise 1 (in-class)  
+  *Implementation of a Multi-Layer Perceptron (MLP) for image classification.*
+
+- **`exercise_2.py`** — Exercise 2 (in-class)  
+  *Implementation of Federated Averaging (FedAvg): local training, evaluation, aggregation of the client models and the server loop.*
+
+- **`exercise_3.py`** — Exercise 3 (in-class)  
+  *Implementation of Federated Nesterov acceleration (Fed-Nest).*
+
+- **`exercise_4.py`** — Exercise 4 (in-class)  
+  *Implementation of decentralized FedAvg, where the clients mix their models with their neighbours over a graph, without a server.*
+
 ---
 
 

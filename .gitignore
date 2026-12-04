@@ -214,3 +214,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Datasets downloaded by the labs
+data/
+# Figures of fed_lab: embedded as base64 in the notebook; the folder and its scripts stay local
+fed_lab/img/
